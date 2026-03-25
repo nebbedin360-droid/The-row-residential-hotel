@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Row Residential Hotel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: white;
+}
+
+/* HEADER */
+header {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 50px;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: orange;
+}
+
+/* SECTION */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* IMAGE BLOCK */
+.image-block {
+  margin: 80px 0;
+  animation: fadeUp 1.5s ease;
+}
+
+.image-block img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,215,0,0.5);
+}
+
+.quote {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #ddd;
+  font-style: italic;
+}
+
+/* MAP */
+iframe {
+  width: 90%;
+  height: 400px;
+  border: none;
+  border-radius: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  padding: 40px;
+  text-align: center;
+  border-top: 2px solid gold;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>The Row Residential Hotel</h1>
+    <a href="tel:0956000055" class="btn">📞 Call Now</a>
+  </div>
+</header>
+
+<div class="section">
+  <h2>Experience Luxury Living</h2>
+</div>
+
+<!-- 10 IMAGE SECTIONS -->
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb210e1">
+  <div class="quote">"Where comfort meets elegance."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808">
+  <div class="quote">"Your perfect stay in Addis Ababa."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+  <div class="quote">"Relax in style and peace."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+  <div class="quote">"Luxury rooms designed for you."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+  <div class="quote">"A place that feels like home."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7">
+  <div class="quote">"Modern comfort in every corner."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461">
+  <div class="quote">"Enjoy premium living spaces."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+  <div class="quote">"Feel the difference in quality."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+  <div class="quote">"Designed for relaxation and luxury."</div>
+</div>
+
+<div class="image-block">
+  <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+  <div class="quote">"Your unforgettable hotel experience."</div>
+</div>
+
+<!-- LOCATION -->
+
+<div class="section">
+  <h2>📍 Our Location</h2>
+  <iframe src="https://maps.google.com/maps?q=8.992600,38.788544&z=15&output=embed"></iframe>
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <h2>The Row Residential Hotel</h2>
+  <p>📞 095 600 0055</p>
+  <p>📍 Addis Ababa, Ethiopia</p>
+  <br>
+  <p>Made by Nebbedin</p>
+</footer>
+
+</body>
+</html>
